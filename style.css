@@ -85,6 +85,12 @@ nav a:hover {
     color: #DDDDDD;
 }
 
+/* Performance Cars Hero */
+
+#hero.cars-hero {
+    background-image: url("images/cars-banner.png");
+}
+
 /* Main Content Layout */
 
 #content {
@@ -188,6 +194,43 @@ footer {
 
 footer a {
     color: #FF6B6B;
+}
+
+/* Vehicle Page Images */
+
+.vehicle-photo {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+main a {
+    color: #C62828;
+}
+/* Performance Car Comparison Table */
+
+.car-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.car-table th,
+.car-table td {
+    border: 1px solid #CCCCCC;
+    padding: 12px;
+    text-align: left;
+}
+
+.car-table th {
+    background-color: #262A32;
+    color: #FFFFFF;
+}
+
+.car-table tr:nth-child(even) {
+    background-color: #F5F5F5;
 }
 
 /* Responsive Layout */
